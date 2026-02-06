@@ -1,0 +1,84 @@
+.card-1 {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/reusable-banners-card-1-bg.png');
+  background-size: cover;
+}
+
+.card-2 {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  flex-direction: column;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/reusable-banners-card-2-bg.png');
+  background-size: cover;
+}
+
+.card-3 {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/reusable-banners-card-3-bg.png');
+  background-size: cover;
+}
+
+/* Write your code here. */
+.card {
+  padding: 20px;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: #cbced2;
+  border-width: 2px;
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 768px){
+  .card{
+    padding:  40px;
+    margin-bottom: 30px;
+  }
+}
+
+.title {
+  color: #326a9d;
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: bold;
+}
+
+@media screen and (min-width: 768px){
+  .title{
+    font-size: 50px;
+  }
+}
+
+.sub-title {
+  color: #64748b;
+  font-family: 'Roboto';
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+@media screen and (min-width: 768px){
+  .sub-title{
+    font-size: 20px;
+  }
+}
+
+.button {
+  border-radius: 5px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: #326a9d;
+  padding: 10px;
+  font-family: 'Roboto';
+  font-size: 12px;
+  background-color: #ffffff;
+  color: #326a9d;
+  font-weight: bold;
+}
+
+@media screen and (min-width: 768px){
+  .button{
+    font-size: 15px;
+  }
+}
